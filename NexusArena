@@ -1,4 +1,6 @@
+
 <!DOCTYPE html>
+<html lang="fa" dir="rtl">
 from pathlib import Path
 
 html = r'''<!doctype html>
