@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 from pathlib import Path
 
 html = r'''<!doctype html>
